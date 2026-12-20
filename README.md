@@ -4,6 +4,7 @@
 <img src="./new2.png" width="100%" alt="Saman Qasempour Banner"/>
 
 <h1 align="center">👋 Hi, I'm Saman Qasempour</h1>
+<p align="center" dir="rtl">سامان قاسم‌پور · مهندس DevOps و توسعه‌دهندهٔ وب · <a href="https://samansmg.ir/fa/about">معرفی فارسی</a></p>
 <p align="center">
   DevOps Engineer • Python Developer • AI Enthusiast
 </p>
